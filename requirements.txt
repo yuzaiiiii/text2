@@ -1,0 +1,5 @@
+# 销售数据分析工具依赖库
+# 安装命令: pip install -r requirements.txt
+
+pandas>=1.5.0
+matplotlib>=3.5.0
